@@ -1,15 +1,14 @@
 This project has been inspired by Age of Empires 2: Age of Kings. The game is very early in development and serves mostly as a practice exercise for me as a new developer. Below is a brief description of the current state of the game.
 
 # Units
-Selected with the left mouse button and moved with the right mouse button. Currently, multiple units moving toward the same destination will end up overlapping. Units only include soldiers and villagers are yet to be added.
+Movable, killable objects that are selected with the left mouse button and moved with the right mouse button. Multiple selection is achieved by holding CTRL or clicking and dragging. Drag selection however does not show the selection box. Currently, multiple units moving toward the same destination will end up overlapping. Units only include soldiers, as villagers are yet to be added. Units, as well as enemies, are randomly spawned on their own halves of the screen using the Z and X keys for the purpose of quick testing.
 
 ### Soldiers
-Movement is based on the each soldier's attack stance, which currently only determines how long it will pursue a target for. There are only swordsmen thus far and their custom attacks are to be added next.
+The behaviour of each soldier is based on their individual attack stance, which determines how long it will pursue a target for, as well as whether or not it will attack. Attacks currently occur constantly and are not yet based on unit attack speed. When a target is found, the soldier will get into position next to the target and begin to attack. Movement otherwise will result in overlapping of units.
 
 # Enemies
-### Computer
-Currently there are no computer players so a temporary `Computer` class is used to experiment unit behaviours with enemies.
+There are currently no computer players, so a temporary `Computer` class with its own units is used. One single enemy is controllable using the mouse and SPACE key in order to experiment with the behaviours of soldiers around it.
 
 # To Do Next
-1. Add collisions between units
-2. Add attacks for soldiers
+- Add archers
+- Add villagers
