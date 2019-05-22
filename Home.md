@@ -13,8 +13,8 @@ Melee unit that positions itself next to its target. It is spawned with the Z ke
 Medium range unit that fires arrows at its target. It is spawned with the A key while enemy archers are spawned with the S key.
 
 # Enemies
-There are currently no computer players, so a temporary `Computer` class with its own units is used. One single enemy is controllable using the mouse and SPACE key in order to experiment with the behaviours of soldiers around it.
+There are currently no computer players, so a temporary `Computer` class with its own units is used. All enemy soldiers are on aggressive stance and will attack the nearest units.
 
 # To Do Next
-- Make computer attack
 - Add villagers
+- Add structures
